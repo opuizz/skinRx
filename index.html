@@ -7,6 +7,8 @@
     <link rel="stylesheet" href="css/font.css" />
     <link rel="stylesheet" href="css/reset.css" />
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="css/swiper.css" />
   </head>
   <body>
     <nav id="gnb">
@@ -66,24 +68,39 @@
       <div class="container">
         <h2 class="ir_so">메인베너</h2>
         <section class="main_banner" aria-label="메인 프로모션 배너">
-          <div class="rolling_banner">
-            <img src="img/main_roll01.png" alt="lotus이미지" />
-          </div>
-          <div class="feature_item">
-            <figcaption>feature item</figcaption>
-            <figure class="feature_img">
-              <a href="#"><img src="img/feature_item.png" alt="" /></a>
-            </figure>
-            <div class="item_txt">
-              <ul>
-                <li>Royal Apothic</li>
-                <li>로얄아포틱 홀랜드파크 핸드크림</li>
-                <li><span class="money">19,000</span><span class="cancel">23,750</span></li>
-              </ul>
+          <!-- swiper 슬라이딩 만들기 -->
+          <div class="swiper rolling_banner">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide"><img src="img/main_roll01.png" alt="1" /></div>
+              <div class="swiper-slide"><img src="img/main_roll02.png" alt="2" /></div>
+              <div class="swiper-slide"><img src="img/main_roll03.png" alt="3" /></div>
+              <div class="swiper-slide"><img src="img/main_roll01.png" alt="4" /></div>
+              <div class="swiper-slide"><img src="img/main_roll02.png" alt="5" /></div>
+              <div class="swiper-slide"><img src="img/main_roll03.png" alt="6" /></div>
             </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+            <!-- <img src="img/main_roll01.png" alt="lotus이미지" /> -->
           </div>
-          <div class="main_event">
-            <span class="ir_so">메인 이벤트</span>
+
+          <div class="event_inner">
+            <div class="feature_item">
+              <figcaption>feature item</figcaption>
+              <figure class="feature_img">
+                <a href="#"><img src="img/feature_item.png" alt="" /></a>
+              </figure>
+              <div class="item_txt">
+                <ul>
+                  <li>Royal Apothic</li>
+                  <li>로얄아포틱 홀랜드파크 핸드크림</li>
+                  <li><span class="money">19,000</span><span class="cancel">23,750</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="main_event">
+              <span class="ir_so">메인 이벤트</span>
+            </div>
           </div>
         </section>
         <!-- //main banner -->
@@ -113,9 +130,9 @@
               <div class="pick_icon ir_pm">단독</div>
               <div class="item_txt">
                 <ul>
-                  <li>Royal Apothic</li>
-                  <li>로얄아포틱 홀랜드파크 핸드크림</li>
-                  <li><span class="money">19,000</span><span class="cancel">23,750</span></li>
+                  <li>Molton Brown</li>
+                  <li>[몰튼브라운] 일랑일랑 바디로션 300ml</li>
+                  <li><span class="money">35,700</span><span class="cancel">42,000</span></li>
                 </ul>
               </div>
             </div>
@@ -124,46 +141,162 @@
               <div class="pick_icon ir_pm icon_02">무료배송</div>
               <div class="item_txt">
                 <ul>
-                  <li>Royal Apothic</li>
-                  <li>로얄아포틱 홀랜드파크 핸드크림</li>
-                  <li><span class="money">19,000</span><span class="cancel">23,750</span></li>
+                  <li>DASODA</li>
+                  <li>다소다 메가 리퀴드 아이라이너 3개</li>
+                  <li><span class="money">25,900</span><span class="cancel">37,000</span></li>
                 </ul>
               </div>
             </div>
             <div class="pick">
-              <div class="pick_img"><img src="img/spe_product03.png" alt="" /></div>
+              <div class="pick_img"><img src="img/spe_product03.png" alt="로얄 아포틱3" /></div>
               <div class="pick_icon ir_pm">단독</div>
               <div class="item_txt">
                 <ul>
-                  <li>Royal Apothic</li>
-                  <li>로얄아포틱 홀랜드파크 핸드크림</li>
-                  <li><span class="money">19,000</span><span class="cancel">23,750</span></li>
+                  <li>trilogy</li>
+                  <li>트릴로지 로즈힙오일 트리플 세트</li>
+                  <li><span class="money">78,000</span><span class="cancel">87,000</span></li>
                 </ul>
               </div>
             </div>
             <div class="pick">
-              <div class="pick_img"><img src="img/spe_product04.png" alt="" /></div>
+              <div class="pick_img"><img src="img/spe_product04.png" alt="로얄 아포틱" /></div>
               <div class="pick_icon ir_pm icon_04">쿠폰</div>
               <div class="item_txt">
                 <ul>
-                  <li>Royal Apothic</li>
-                  <li>로얄아포틱 홀랜드파크 핸드크림</li>
-                  <li><span class="money">19,000</span><span class="cancel">23,750</span></li>
+                  <li>23years old</li>
+                  <li>바데카실 MINI 30g</li>
+                  <li><span class="money">22,000</span><span class="cancel">24,500</span></li>
                 </ul>
               </div>
             </div>
           </div>
         </section>
         <!-- //special picks -->
-        <section class="magazine" aria-label="메거진"></section>
+        <section class="magazine" aria-label="메거진">
+          <img src="img/magazine.png" alt="" />
+        </section>
         <!-- //magazine -->
-        <section class="brand_focous" aria-label="브랜드 포커스"></section>
+        <section class="brand_focous" aria-label="브랜드 포커스">
+          <div class="title">
+            <h2>BRAND FOCUS</h2>
+          </div>
+          <div class="swiper product_box">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide"><img src="img/brand_product01.png" alt="브랜드상품1" /></div>
+              <div class="swiper-slide"><img src="img/brand_product02.png" alt="브랜드상품2" /></div>
+              <div class="swiper-slide"><img src="img/brand_product03.png" alt="브랜드상품3" /></div>
+              <div class="swiper-slide"><img src="img/brand_product01.png" alt="브랜드상품1" /></div>
+              <div class="swiper-slide"><img src="img/brand_product02.png" alt="브랜드상품2" /></div>
+              <div class="swiper-slide"><img src="img/brand_product03.png" alt="브랜드상품3" /></div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </section>
         <!-- //brand_focous -->
+        <section class="best_contents" aria-label="베스트 브랜드">
+          <div class="title">
+            <h2>BEST BRAND'S IT BEAUTY</h2>
+          </div>
+          <div class="best_inner">
+            <div class="best_menu">
+              <ul>
+                <li class="best_box"><a href="html/sub01.html" target="menu"></a></li>
+                <li class="best_box2"><a href="html/sub02.html" target="menu"></a></li>
+                <li class="best_box3"><a href="html/sub03.html" target="menu"></a></li>
+                <li class="best_box4"><a href="html/sub04.html" target="menu"></a></li>
+              </ul>
+            </div>
+            <div class="best_iframe">
+              <div class="iframe">
+                <iframe src="img/best_main00.jpg" frameborder="1" width="768" height="288" name="menu"></iframe>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- //best contents -->
+        <section class="tap_box">
+          <div class="title">
+            <h2>TOP SELLER</h2>
+          </div>
+          <ul class="seller_box">
+            <li>
+              <a href=""><img src="img/tap_product01.png" alt="" /></a>
+            </li>
+            <li>
+              <a href=""><img src="img/tap_product02.png" alt="" /></a>
+            </li>
+            <li>
+              <a href=""><img src="img/tap_product03.png" alt="" /></a>
+            </li>
+          </ul>
+        </section>
+        <!-- //tap_box -->
       </div>
     </main>
     <!-- //main -->
 
-    <footer id="footer">footer</footer>
+    <footer id="footer">
+      <div class="container">
+        <div class="title"></div>
+        <div class="footer_inner">
+          <ul>
+            <li class="footer_01">
+              <p class="footer_box1">고객센터</p>
+              <p class="footer_box1-1">1566-1140</p>
+              <p class="footer_box1-3">상담시간:<em>오전 9시~오후6시</em></p>
+              <p class="footer_box1-4">점심시간:<em>정오 12시~오후1시</em></p>
+            </li>
+            <li class="footer_02">
+              <div class="footer_box2">NEWS & NOTICE</div>
+              <div>
+                <ul class="news">
+                  <li>&#8231;[공지] 카드사 무이자 할부 안내</li>
+                  <li>&#8231;[발표] '제주도 바캉스 지원 이벤트' 당첨자 안내</li>
+                  <li>&#8231;[발표] '센텔라' 뷰티테스터 당첨자 안내입니다.</li>
+                </ul>
+              </div>
+            </li>
+            <li class="footer_03">
+              <div class="box01">
+                <p class="box01_1">OUTLET</p>
+                <p>Lowest priced ever</p>
+              </div>
+              <div class="box02">
+                <p class="box02_1">FAN SKINRx</p>
+                <p class="box02_2">Brand supporters</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
     <!-- //footer -->
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script>
+      var swiper = new Swiper(".product_box", {
+        loop: true,
+        slidesPerView: 3,
+        spaceBetween: 30,
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        //   autoplay: {
+        //   delay: 500,
+        //   disableOnInteraction: false,
+        // },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+      });
+    </script>
   </body>
 </html>

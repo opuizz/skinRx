@@ -1,0 +1,11 @@
+.product_box .swiper-button-next,
+.product_box .swiper-button-prev {
+  color: #606060;
+}
+
+.swiper-pagination-bullet {
+  background: red;
+}
+.swiper-pagination-bullet-active {
+  background: #606060;
+}

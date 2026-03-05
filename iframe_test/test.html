@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      li {
+        list-style: none;
+      }
+      a {
+        text-decoration: none;
+        color: aliceblue;
+      }
+      #wrap {
+        width: 1000px;
+        margin: 0 auto;
+        background-color: aquamarine;
+      }
+      ul {
+        display: flex;
+        height: 80px;
+        justify-content: space-between;
+        align-items: center;
+      }
+      li {
+        width: 20%;
+        height: inherit;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      li:nth-child(1) {
+        background-color: rgb(79, 150, 150);
+      }
+      li:nth-child(2) {
+        background-color: rgb(133, 180, 78);
+      }
+      li:nth-child(3) {
+        background-color: rgb(111, 98, 184);
+      }
+      li:nth-child(4) {
+        background-color: rgb(219, 114, 214);
+      }
+      li:nth-child(5) {
+        background-color: rgb(235, 51, 82);
+      }
+      .iframe {
+        height: 600px;
+        background-color: gray;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>iframe 연습</h1>
+    <div id="wrap">
+      <ul>
+        <li><a href="../html/sub01.html" target="color">menu01</a></li>
+        <li><a href="../html/sub02.html" target="color">menu02</a></li>
+        <li><a href="../html/sub03.html" target="color">menu03</a></li>
+        <li><a href="../html/sub04.html" target="color">menu04</a></li>
+      </ul>
+      <div class="iframe">
+        <iframe src="" frameborder="1" width="100%" height="600" name="color"></iframe>
+      </div>
+    </div>
+  </body>
+</html>
